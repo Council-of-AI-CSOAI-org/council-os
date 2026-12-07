@@ -10,8 +10,7 @@ Not a certifier. Scores are never sold. Regulators free forever.
 
 ## Public board (living)
 
-**22 axis · 15 measured · 7 empty.** Grammar from `GET https://councilof.ai/api/gspc`
-(`totals.public_count`). Empty cells stay empty. A reproduction card is not a
+**Live board (`GET https://councilof.ai/api/gspc`):** `34 axes · 34 measured` (`totals.public_count` at update time; always read the live API rather than freezing counts in prose). Active production tree: [CSOAI-ORG/councilof-ai](https://github.com/CSOAI-ORG/councilof-ai). Empty cells stay empty. A reproduction card is not a
 live CSOAI card.
 
 The old public grammar was fourteen GSPC axes (13-of-14 until jail). That
@@ -61,7 +60,7 @@ python3 ops/reject_vendor_trees.py
 Spray is `/embed` + `/badge` + card verify on *their* origin, not a 600-repo merge.
 
 Current interop artifacts also include the
-[card conformance corpus](https://github.com/CSOAI-ORG/councilof-ai/tree/conformance-runs/docs/card-conformance)
+[card conformance corpus](https://councilof.ai/gspc-verify/)
 — stdlib-only, so a stranger can verify the format without trusting us.
 
 ## Doctrine (from the master spec — violations are failures)
