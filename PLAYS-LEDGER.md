@@ -68,7 +68,7 @@ Today: `/api/badge` (SVG) + `/gspc-verify` work → third parties can embed a *b
 ---
 
 ## OWNER GATES that unlock the paid half (compute doesn't unlock these)
-1. **Signing key** — AWS KMS (both curves since Nov 2025) OR cb-mpc-on-Oracle (sovereign). Unblocks every
+1. **Signing key** — AWS KMS (both curves since Nov 2025) OR cb-mpc-on-Oracle (self-hosted). Unblocks every
    mainnet measured verdict. The harness already committed the KMS client — "gated only on the owner's key."
 2. **Counsel** — the committed attestation-language brief → securities counsel before any mainnet named-security verdict.
 3. **Send the two SCITT emails** (interop reply landed; agenda note ready).
