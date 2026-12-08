@@ -65,7 +65,7 @@ while true:
 - Hands each lane its next move; lane claims it, ships through the gates, reports.
 - Idle lanes pull the next unclaimed axis-improvement or gap-fill.
 - Emits a heartbeat to the board so `/os` shows the fleet honestly (OFFLINE is a
-  first-class state — never a fabricated fleet, per SovereignTown's own rule).
+  first-class state — never a fabricated fleet, per SimTown's own rule).
 
 ## The FOUR HARD CONSTRAINTS (violations = the failure modes we already hit)
 
@@ -80,7 +80,7 @@ while true:
    GPU only for swarm/jail, on demand. Never leave GPU pods idle-billing.
 
 ## Owner gates that DON'T unlock by scaling compute
-- **Signing key**: AWS KMS (both curves) OR cb-mpc-on-Oracle (owned/sovereign). The
+- **Signing key**: AWS KMS (both curves) OR cb-mpc-on-Oracle (owned/self-hosted). The
   harness committed the KMS client — "gated only on the owner's key/API-key."
 - **Counsel sign-off**: the committed legal brief → counsel, before ANY mainnet
   verdict on a named security. Coverage/UNMEASURED needs neither and runs now.

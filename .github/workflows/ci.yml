@@ -16,3 +16,5 @@ jobs:
           echo "CSOAI-ORG repository CI check passed"
           test -f README.md && echo "README.md exists"
           test -f LICENSE && echo "LICENSE exists"
+      - name: Run banned-strings gate
+        run: sh ops/banned_strings_check.sh

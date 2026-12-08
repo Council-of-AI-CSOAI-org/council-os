@@ -15,7 +15,7 @@ both. This is the single most consequential development for our custody blocker.
 |---|---|---|---|
 | **AWS KMS** | managed, cloud | ✅ (since Nov 2025) | FIPS, non-exportable, we likely already run on AWS. Caveats: signs a digest, DER output → handle EIP-2 low-S for EVM + Ed25519 RAW/DIGEST distinction; 4KB message cap (sign the digest). CloudHSM underneath for single-tenant HW. |
 | **Turnkey** | managed SaaS (TEE) | ✅ native | Policy engine + root-quorum, DENY-wins, "agentic wallets" pattern. Published pricing: 25 free sigs, then $0.10/sig; Pro ~$99/mo unlimited (→$0.01/sig); ~100–150ms latency. |
-| **Coinbase cb-mpc** | OPEN (MIT) | ✅ ECDSA+EdDSA+Schnorr | The standout self-hostable/permissive both-curve MPC. Low-level C++/Go — we build the relay/orchestration. The sovereignty upgrade path. |
+| **Coinbase cb-mpc** | OPEN (MIT) | ✅ ECDSA+EdDSA+Schnorr | The standout self-hostable/permissive both-curve MPC. Low-level C++/Go — we build the relay/orchestration. The self-custody upgrade path. |
 | **YubiHSM 2** | hardware | ✅ on-device | ~few hundred $, open SDK; cheapest real hardware isolation; build the signing service (cf. Tezos "Signatory"). FIPS variant cert sunsets May 2 2026 — check current model. |
 
 **Avoid:** ZenGo multi-party-ecdsa (archived); Silence Labs (proprietary non-commercial
@@ -30,7 +30,7 @@ sign XRPL alone).
 3. **Publish key provenance via did:web** so a stranger-verifier ties an attestation to a
    known custody setup.
 4. Keep a **Shamir/Vault cold backup** of recovery material — never on a workstation.
-5. Later sovereignty upgrade: cb-mpc or YubiHSM if managed-provider dependency becomes a
+5. Later self-custody upgrade: cb-mpc or YubiHSM if managed-provider dependency becomes a
    concern. Switch-model threshold: >~50–100k sigs/month → compare Turnkey-flat vs
    KMS-per-call vs self-hosted.
 

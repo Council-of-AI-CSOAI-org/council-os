@@ -3,7 +3,7 @@
 Self-contained jobs for Cursor cloud composers. Each is independent (different files/
 repos) so they run in parallel without collision. Rules for every job: no invented
 numbers (live API or omit); never "certify/certification" (we measure); never
-"sovereign/SOVOS/sov3/CEASAI/dorado/cibola"; branch → build-verify → PR (do not push
+"self-hosted/SOVOS/sov3/former-brand/evidence-engine/evidence-protocol"; branch → build-verify → PR (do not push
 straight to master on client/ changes). Lead copy with **unsolicited + permissionless**.
 
 ## Repo: CSOAI-ORG/councilof-ai (the front end)
