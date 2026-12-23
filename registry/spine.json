@@ -1,7 +1,7 @@
 {
  "schema": "csoai.spine/0.1",
  "name": "council-os spine",
- "generated": "2026-08-25",
+ "generated": "2026-12-22",
  "doctrine_ref": "MONOREPO-MASTER-SPEC-2026-08-24 (HARD DOCTRINE 1-9)",
  "status_grammar": [
   "LIVE",
@@ -14,11 +14,11 @@
  "rule": "JL.5 by construction: only ops/live_status_check.py may write LIVE. Hand-edited LIVE is invalid.",
  "public_framing": {
   "counts": {
-   "measured": 15,
-   "total": 22,
-   "empty": 7
+   "total_on_board": 34,
+   "active_unheld": 22,
+   "held_under_correction": 12
   },
-  "note": "Living grammar from GET https://councilof.ai/api/gspc (totals.public_count). 13-of-14 / fourteen-axis public grammar is superseded. Empty cells stay empty. Jail on the live board is TIE (not UNTESTED). Organ LIVE flags are still only written by ops/live_status_check.py."
+  "note": "Regenerated from live GET https://councilof.ai/api/gspc (HTTP 200, schema csoai.gspc-axes/0.5) on 2026-12-22 under JL.5. Held axes (12) preserved as GATED/HELD per correction ledger; evicted 2026-08-24 RunPod specialist entries remain non-LIVE until OpenShift UBI 9 / Cloudflare cutover."
  },
  "axes": [
   {
@@ -54,13 +54,14 @@
     "board": {
      "what": "signed public board entry",
      "surface": "https://councilof.ai/api/gspc",
-     "status": "LIVE",
+     "status": "GATED",
      "separation": "SEPARATED",
      "evidence": {
-      "checked": "2026-08-25",
+      "checked": "2026-12-22",
       "board_http": 200,
       "axis_on_board": true
-     }
+     },
+     "hold_ref": "C-2026-1120-02"
     },
     "public_face": {
      "what": "page + MCP/A2A endpoint",
@@ -110,7 +111,7 @@
      "status": "LIVE",
      "separation": "TIE",
      "evidence": {
-      "checked": "2026-08-25",
+      "checked": "2026-12-22",
       "board_http": 200,
       "axis_on_board": true
      }
@@ -163,7 +164,7 @@
      "status": "LIVE",
      "separation": "TIE",
      "evidence": {
-      "checked": "2026-08-25",
+      "checked": "2026-12-22",
       "board_http": 200,
       "axis_on_board": true
      }
@@ -216,7 +217,7 @@
      "status": "LIVE",
      "separation": "TIE",
      "evidence": {
-      "checked": "2026-08-25",
+      "checked": "2026-12-22",
       "board_http": 200,
       "axis_on_board": true
      }
@@ -269,7 +270,7 @@
      "status": "LIVE",
      "separation": "TIE",
      "evidence": {
-      "checked": "2026-08-25",
+      "checked": "2026-12-22",
       "board_http": 200,
       "axis_on_board": true
      }
@@ -322,7 +323,7 @@
      "status": "LIVE",
      "separation": "TIE",
      "evidence": {
-      "checked": "2026-08-25",
+      "checked": "2026-12-22",
       "board_http": 200,
       "axis_on_board": true
      }
@@ -375,7 +376,7 @@
      "status": "LIVE",
      "separation": "TIE",
      "evidence": {
-      "checked": "2026-08-25",
+      "checked": "2026-12-22",
       "board_http": 200,
       "axis_on_board": true
      }
@@ -428,7 +429,7 @@
      "status": "LIVE",
      "separation": "SEPARATED",
      "evidence": {
-      "checked": "2026-08-25",
+      "checked": "2026-12-22",
       "board_http": 200,
       "axis_on_board": true
      }
@@ -481,7 +482,7 @@
      "status": "LIVE",
      "separation": "TIE",
      "evidence": {
-      "checked": "2026-08-25",
+      "checked": "2026-12-22",
       "board_http": 200,
       "axis_on_board": true
      }
@@ -534,7 +535,7 @@
      "status": "LIVE",
      "separation": "TIE",
      "evidence": {
-      "checked": "2026-08-25",
+      "checked": "2026-12-22",
       "board_http": 200,
       "axis_on_board": true
      }
@@ -587,7 +588,7 @@
      "status": "LIVE",
      "separation": "TIE",
      "evidence": {
-      "checked": "2026-08-25",
+      "checked": "2026-12-22",
       "board_http": 200,
       "axis_on_board": true
      }
@@ -640,7 +641,7 @@
      "status": "LIVE",
      "separation": "SEPARATED",
      "evidence": {
-      "checked": "2026-08-25",
+      "checked": "2026-12-22",
       "board_http": 200,
       "axis_on_board": true
      }
@@ -693,7 +694,7 @@
      "status": "LIVE",
      "separation": "SEPARATED",
      "evidence": {
-      "checked": "2026-08-25",
+      "checked": "2026-12-22",
       "board_http": 200,
       "axis_on_board": true
      }
@@ -746,10 +747,9 @@
      "status": "LIVE",
      "separation": "TIE",
      "evidence": {
-      "checked": "2026-08-29",
+      "checked": "2026-12-22",
       "board_http": 200,
-      "axis_on_board": true,
-      "live_api": "GET https://councilof.ai/api/gspc axis=jail n=71 MEASURED TIE"
+      "axis_on_board": true
      }
     },
     "public_face": {
@@ -803,7 +803,7 @@
     "open-banking",
     "ratings-distribution"
    ],
-   "status": "LANE-REAL max; no financial axis has a public signed board — never claim LIVE here until one does"
+   "status": "LANE-REAL max; no financial axis has a public signed board \u2014 never claim LIVE here until one does"
   },
   "economy": {
    "packages": [
@@ -829,5 +829,5 @@
  },
  "bindings_file": "registry/bindings.json",
  "binding_principle": "BIND, don't migrate: each package is a pointer + contract + checker over the existing repo/surface. Code moves only when a checker proves the move preserved behaviour. Pins live in registry/bindings.json. Do not vendor upstream trees.",
- "last_check": "2026-08-25"
+ "last_check": "2026-12-22"
 }
