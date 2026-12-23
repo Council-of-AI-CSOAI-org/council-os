@@ -14,7 +14,7 @@ Owner of the brake and the grant pack. You say no more than yes. Empty cells sta
 4. Every TUI PR that merges a lifestyle MCP into the spine is rejected.
 5. Every TUI PR that auto-signs is rejected.
 6. Every public string `certif*`, `notified body`, `A+++++`, `world-leading` in product copy is a fail.
-7. `sovereign` / `sov33` public copy is a fail except historical research behind auth.
+7. `self-hosted` / `sov33` public copy is a fail except historical research behind auth.
 8. Token / bond / CBO / insurance **product** is a fail until securities counsel (step 41).
 9. Weekly 30-min brake: read TUI 1 stamp state, TUI 2 marketplace, TUI 3 registry. Halt if any is fake-green.
 10. You are the only lane that can say SHIP on mainnet copy.

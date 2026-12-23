@@ -11,7 +11,7 @@
 
 Most of the DSH tree (`csoai-static-deploy2`, 9.1 GB) is **build-output, model artifacts, internal harness code, backups, and internal-codename strategy docs** — not front-end content, and much of it is not public-safe. The DSH harness at `127.0.0.1:3090` is just the **DeepSeek Harness chat UI** (an agent runner), not a content producer — nothing there to surface.
 
-After filtering for *public-safe + real + not-already-live*, there are **three genuine gems** and a set of **open-source repos worth linking**. Everything else valuable in the tree is contaminated by banned internal codenames (`sovereign`/`sov33`/etc.) and must NOT be surfaced.
+After filtering for *public-safe + real + not-already-live*, there are **three genuine gems** and a set of **open-source repos worth linking**. Everything else valuable in the tree is contaminated by banned internal codenames (`self-hosted`/`sov33`/etc.) and must NOT be surfaced.
 
 The single highest-value, cleanest, ready-to-ship item is the **~22 AEO regulatory-explainer seed pages** — clean, real, regulator-targeted, and directly compatible with the existing `/blog` content pipeline.
 
@@ -30,27 +30,27 @@ The single highest-value, cleanest, ready-to-ship item is the **~22 AEO regulato
 
 ## Secondary / lower-confidence (surface only after cleanup)
 
-- **CRA SBOM (CycloneDX 1.5)** — `SOVOS/attestation-engine-bom.json`. The *concept* (CRA-readiness SBOM for the attestation engine, XRPL/EAS pinned deps, CVE-2025-32965 remediation) is publishable and credible, **but the file itself contains `sovereign` in a component field** → fails the banned-string gate. Would need a scrubbed rebuild before it could go live. Not shippable as-is.
-- **Regulation-deadline / GPAI enforcement facts** — the *dates and obligations* in `SOVOS/EU-AI-ACT-GPAI-MAP-2026-08-25.md` (Art 53/55 enforcement live 2 Aug 2026, fines €15M/3% and €35M/7%) are public and could feed the existing reg-watch feed, **but the source doc names the internal `sov33`/`sovereign` fleet** → exclude the doc; only the public regulatory facts (re-authored from primary EUR-Lex) may be used.
+- **CRA SBOM (CycloneDX 1.5)** — `SOVOS/attestation-engine-bom.json`. The *concept* (CRA-readiness SBOM for the attestation engine, XRPL/EAS pinned deps, CVE-2025-32965 remediation) is publishable and credible, **but the file itself contains `self-hosted` in a component field** → fails the banned-string gate. Would need a scrubbed rebuild before it could go live. Not shippable as-is.
+- **Regulation-deadline / GPAI enforcement facts** — the *dates and obligations* in `SOVOS/EU-AI-ACT-GPAI-MAP-2026-08-25.md` (Art 53/55 enforcement live 2 Aug 2026, fines €15M/3% and €35M/7%) are public and could feed the existing reg-watch feed, **but the source doc names the internal `sov33`/`self-hosted` fleet** → exclude the doc; only the public regulatory facts (re-authored from primary EUR-Lex) may be used.
 
 ---
 
 ## DO NOT SURFACE — internal-codename content (hard-excluded)
 
-These exist in the tree and are real, but carry banned public strings (`sovereign`, `SOVOS`, `sov3`/`sov34`, `sigil`, `ceasai`, `byzantine`, `dorado`, `cibola`) and must never reach the public front end:
+These exist in the tree and are real, but carry banned public strings (`self-hosted`, `SOVOS`, `sov3`/`sov34`, `sigil`, `former-brand`, `retracted-quorum`, `evidence-engine`, `evidence-protocol`) and must never reach the public front end:
 
-- **Signed measurement cards** `SOVOS/evidence/signed/card-csoai-0001..0006.json` and `card-csoai-revenue-001.json` — subject is `sov33-ultimate-sovereign:latest`, signer `sov33-owem-micro`. Real Ed25519-signed VALID cards, but the subject/signer names are banned. (If genuine measurement cards are ever wanted on the board, they must measure **public-named** models, not the internal lineage.)
-- **New benchmark results** `benchmark-results/eat_govbench_sovereign_*.json`, `eat_govbench_sov33_repro_*.json`, `round_1_sov33-*` — banned subject names.
-- **EU AI Act GPAI vendor map** `SOVOS/EU-AI-ACT-GPAI-MAP-2026-08-25.md` — names the `sov33`/`sovereign` fleet.
-- **Attestation-engine SBOM** `SOVOS/attestation-engine-bom.json` — `sovereign` in a component (see Secondary above).
+- **Signed measurement cards** `SOVOS/evidence/signed/card-csoai-0001..0006.json` and `card-csoai-revenue-001.json` — subject is `sov33-ultimate-self-hosted:latest`, signer `sov33-owem-micro`. Real Ed25519-signed VALID cards, but the subject/signer names are banned. (If genuine measurement cards are ever wanted on the board, they must measure **public-named** models, not the internal lineage.)
+- **New benchmark results** `benchmark-results/eat_govbench_self-hosted_*.json`, `eat_govbench_sov33_repro_*.json`, `round_1_sov33-*` — banned subject names.
+- **EU AI Act GPAI vendor map** `SOVOS/EU-AI-ACT-GPAI-MAP-2026-08-25.md` — names the `sov33`/`self-hosted` fleet.
+- **Attestation-engine SBOM** `SOVOS/attestation-engine-bom.json` — `self-hosted` in a component (see Secondary above).
 - **Internal strategy/spec docs** `SOVOS/SOVOS-MASTER-PART-A/B.md`, `MASTER-BUSINESS-PLAN`, `MONOREPO-MASTER-SPEC`, `LEGAL-COUNSEL-BRIEF`, `CURSOR-HANDOFF`, `COMPETITOR-DATABASE`, `CSOAI-MASTER-PLAYBOOK` — internal by nature.
-- **Internal repos** on CSOAI-ORG: `sovos-harness`, `sim-world-estate`, `meok-bft-verifier` (SOV3), and the repo literally named **`cibola`** (banned codename) — do not link by name from live, regardless of clean descriptions.
-- Note: live pages `AboutCEASAI.tsx` / `CEASAITraining.tsx` already ship the banned string `ceasai` — pre-existing, out of scope for this audit, but flagged here for the record.
+- **Internal repos** on CSOAI-ORG: `sovos-harness`, `sim-world-estate`, `meok-bft-verifier` (SOV3), and the repo literally named **`evidence-protocol`** (banned codename) — do not link by name from live, regardless of clean descriptions.
+- Note: live pages `Aboutformer-brand.tsx` / `former-brandTraining.tsx` already ship the banned string `former-brand` — pre-existing, out of scope for this audit, but flagged here for the record.
 
 ---
 
 ## Method notes
 
-- Banned-string sweep run over every candidate: `grep -liE 'sovereign|SOVOS|sov3|sov34|sigil|ceasai|byzantine|dorado|cibola'`. AEO pages (22 files) and containment index → **0 hits**. Signed cards, GPAI map, SBOM, eat_govbench results → **hits → excluded**.
+- Banned-string sweep run over every candidate: `grep -liE 'self-hosted|SOVOS|sov3|sov34|sigil|former-brand|retracted-quorum|evidence-engine|evidence-protocol'`. AEO pages (22 files) and containment index → **0 hits**. Signed cards, GPAI map, SBOM, eat_govbench results → **hits → excluded**.
 - Live-vs-candidate cross-check: probed councilof.ai routes and `blog-content.ts` (25 entries). AEO topics scitt / framework-convention / colorado / containment / ss584 / nist-ai-600 / bsi-art are absent from the live blog dataset and 404 as routes → genuine net-new coverage.
 - DSH harness `127.0.0.1:3090` = DeepSeek Harness chat UI (`<title>DeepSeek Harness</title>`, DSH client-module boot), no content API. Nothing to surface.

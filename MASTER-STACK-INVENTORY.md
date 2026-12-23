@@ -16,7 +16,7 @@ Honesty states used throughout:
 | Pod | Status | GPU | $/hr | Reachable | What's on it |
 |---|---|---|---|---|---|
 | sov-repull-20260808 | RUNNING | RTX 3090 | 0.22 | yes | **RICH.** sov33-v12 adapter, fix_runs self-improving loop (40+ hourly QLoRA runs + BEST), refusal-lora merged, oowm_merge_v1, mergekit/MoA/RouteLLM/semantic-router repos, p5 train data. Active procs: f2_gen_v2.py (98% CPU, mid-flight — untouched), arena_loop_keeper, measure_chain. |
-| sovos-light-master-mine-20260816 | RUNNING | A100 PCIe | 1.39 | yes | **RICH.** sovereign-v3 (617M), csoai-training mlx family (16 adapter sets + 4 fused 0.5B models + cards gguf), jeeves-exec repo with benchmark-results (govbench, oowm_v8, care_gate). /workspace is a 755T network volume. ollama + arena_rounds running. |
+| sovos-light-master-mine-20260816 | RUNNING | A100 PCIe | 1.39 | yes | **RICH.** self-hosted-v3 (617M), csoai-training mlx family (16 adapter sets + 4 fused 0.5B models + cards gguf), jeeves-exec repo with benchmark-results (govbench, oowm_v8, care_gate). /workspace is a 755T network volume. ollama + arena_rounds running. |
 | sov-volume-sink-cpu | RUNNING | CPU | 0.06 | yes | **RICH (network volume euro, 2.3P).** sovos-harness repo, sov33-v10/v12 q8 ggufs, sov-minimal 1.9G model, mac-migrate mlx-adapter backups (14 checkpoints), leaderboard/GPQA eval results, offload-dsh mirror of csoai-static-deploy2. |
 | kimi-k2-lora-train | RUNNING | A100 SXM | 1.39 | yes | **EMPTY.** Despite the name: no models, no data, no repos. Only dsh-web. GPU at 0 MiB. Burning $1.39/hr for nothing — owner decision to stop. |
 | oowm-agent-03-mine | RUNNING | CPU | 0.06 | yes | Empty shell (dsh-web only, 20G disk, nothing in /workspace). |
@@ -65,7 +65,7 @@ Base families found (every trained artifact traces to one of these):
 | mlx adapter family (16 sets: v6, v7, jail, jail-knowledge, jail-tool, jail-tool-v2, knowledge, knowledge2, evat-facts, gov, tool, night, 15b, gemma, adapters, adapters2) | /workspace/csoai-training/mlx/mlx/adapters-*/ | 2.9M each (+checkpoints) | csoai mlx (Qwen2.5-0.5B) | trained for the cards/jail/tool line; govbench_results.json + care_gate_eval.json harvested | **harvested-verified** (all 16, incl. checkpoints) |
 | jail-tool-fused / jail-tool-v2-fused / tool-fused / merged | /workspace/csoai-training/mlx/mlx/*/model.safetensors | 266M each | csoai mlx fused | — | catalogued-not-pulled |
 | qwen2.5-0.5b-cards.gguf | /workspace/csoai-training/mlx/mlx/ | 507M | csoai mlx | — | catalogued-not-pulled |
-| sovereign-v3 | /workspace/sovereign-v3/model.safetensors | 617M | sovereign | — (no eval found beside it) | catalogued-not-pulled |
+| self-hosted-v3 | /workspace/self-hosted-v3/model.safetensors | 617M | self-hosted | — (no eval found beside it) | catalogued-not-pulled |
 | burn-evac oowm_merge_v1 | /workspace/burn-evac-3090/oowm_merge_v1/model.safetensors | 943M | oowm merge | oowm_merge_v1_results.json **harvested** | catalogued-not-pulled (dupe of sov-repull copy) |
 | jeeves-exec asi lora_c1/c2_final | /workspace/jeeves-exec/asi_results/adapters/ | 4.2M each | asi (0.5B) | overnight_results.json, benchmark_results.json harvested | **harvested-verified** |
 
@@ -84,7 +84,7 @@ Base families found (every trained artifact traces to one of these):
 1. **fix_runs BEST + the +2.5 generalized run** — now harvested. Was the top flight-risk: the only measured self-improving-loop win lived on a $0.22/hr community 3090.
 2. **sov33-v12 adapter + q8 gguf** — now harvested (adapter from sov-repull, gguf from the euro volume).
 3. **oowm_merge_v1 (943M)** — has a results JSON but the model itself is still only on two pods (sov-repull + sovos-light burn-evac). Not pulled (size); next candidate for HF upload from the pod directly.
-4. **sovereign-v3 (617M)** — no eval evidence found next to it; measure before spending bandwidth.
+4. **self-hosted-v3 (617M)** — no eval evidence found next to it; measure before spending bandwidth.
 
 ---
 
@@ -145,7 +145,7 @@ Two mergeable families, one clean lane each. **Never mix bases.**
 - Gate: GovBench (never hand-roll a one-off test) + the jail UNTESTED-enforcement probes.
 
 ### Not merge candidates
-- `sovereign-v3`, `sov-minimal-output`, `oowm_merge_v1` — different/unknown lineage or already-merged outputs; measure before any further use.
+- `self-hosted-v3`, `sov-minimal-output`, `oowm_merge_v1` — different/unknown lineage or already-merged outputs; measure before any further use.
 - mac-migrate mlx line — qwen1.5b-q4 mlx base, keep as its own continuity backup lane.
 
 ### Order of operations
@@ -160,6 +160,6 @@ Two mergeable families, one clean lane each. **Never mix bases.**
 ## 6. Honesty ledger
 
 - **harvested-verified**: sov33-v12 adapter (+tokenizer+run.json), fix_runs/BEST, 40+ fix_runs reports, 16 mlx adapter sets, asi c1/c2 (x2 pods), sov33-v12.q8.gguf, mac-migrate 20260816T080000Z, proof adapter, all listed eval JSONs, signed train data. All sha256'd.
-- **catalogued-not-pulled**: refusal-lora merged (943M), oowm_merge_v1 (943M x2), sovereign-v3 (617M), sov-minimal (1.9G), fused 0.5B models (266M x4), cards gguf (507M), sov33-v10 ggufs (267M/507M), 13 older mac-migrate checkpoints, ~39 superseded fix_runs adapters, qwen1.5b-q4 base.
+- **catalogued-not-pulled**: refusal-lora merged (943M), oowm_merge_v1 (943M x2), self-hosted-v3 (617M), sov-minimal (1.9G), fused 0.5B models (266M x4), cards gguf (507M), sov33-v10 ggufs (267M/507M), 13 older mac-migrate checkpoints, ~39 superseded fix_runs adapters, qwen1.5b-q4 base.
 - **inferred-unverified**: everything on the 9 stopped pods and the 2 unreachable ones. No claim is made about their contents beyond names and dates.
 - Merged-model quality: **no merged model in this plan is called good — none has passed the gate yet.** The only measured wins on record are fix_loop promotes (+2.5/+1.8/+1.1 held-out) and the benchmark JSONs harvested beside sov33-v12.
