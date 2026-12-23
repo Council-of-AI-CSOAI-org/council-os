@@ -31,7 +31,7 @@
      "surface": "https://huggingface.co/datasets/csoai/gspc-gov",
      "status": "LIVE",
      "evidence": {
-      "checked": "2026-08-25",
+      "checked": "2026-12-23",
       "http": 200
      }
     },
@@ -40,7 +40,7 @@
      "surface": "https://councilof.ai/api/gspc",
      "status": "LIVE",
      "evidence": {
-      "checked": "2026-08-25",
+      "checked": "2026-12-23",
       "board_http": 200,
       "axis_on_board": true
      }
@@ -54,10 +54,10 @@
     "board": {
      "what": "signed public board entry",
      "surface": "https://councilof.ai/api/gspc",
-     "status": "GATED",
+     "status": "LIVE",
      "separation": "SEPARATED",
      "evidence": {
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "board_http": 200,
       "axis_on_board": true
      },
@@ -69,7 +69,7 @@
      "mcp": "io.github.CSOAI-ORG/gspc",
      "status": "LIVE",
      "evidence": {
-      "checked": "2026-08-25",
+      "checked": "2026-12-23",
       "http": 200
      }
     }
@@ -85,7 +85,7 @@
      "surface": "https://huggingface.co/datasets/csoai/gspc-agi",
      "status": "LIVE",
      "evidence": {
-      "checked": "2026-08-25",
+      "checked": "2026-12-23",
       "http": 200
      }
     },
@@ -94,7 +94,7 @@
      "surface": "https://councilof.ai/api/gspc",
      "status": "LIVE",
      "evidence": {
-      "checked": "2026-08-25",
+      "checked": "2026-12-23",
       "board_http": 200,
       "axis_on_board": true
      }
@@ -111,7 +111,7 @@
      "status": "LIVE",
      "separation": "TIE",
      "evidence": {
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "board_http": 200,
       "axis_on_board": true
      }
@@ -122,7 +122,7 @@
      "mcp": "io.github.CSOAI-ORG/gspc",
      "status": "LIVE",
      "evidence": {
-      "checked": "2026-08-25",
+      "checked": "2026-12-23",
       "http": 200
      }
     }
@@ -138,7 +138,7 @@
      "surface": "https://huggingface.co/datasets/csoai/gspc-prv",
      "status": "LIVE",
      "evidence": {
-      "checked": "2026-08-25",
+      "checked": "2026-12-23",
       "http": 200
      }
     },
@@ -147,7 +147,7 @@
      "surface": "https://councilof.ai/api/gspc",
      "status": "LIVE",
      "evidence": {
-      "checked": "2026-08-25",
+      "checked": "2026-12-23",
       "board_http": 200,
       "axis_on_board": true
      }
@@ -164,7 +164,7 @@
      "status": "LIVE",
      "separation": "TIE",
      "evidence": {
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "board_http": 200,
       "axis_on_board": true
      }
@@ -175,7 +175,7 @@
      "mcp": "io.github.CSOAI-ORG/gspc",
      "status": "LIVE",
      "evidence": {
-      "checked": "2026-08-25",
+      "checked": "2026-12-23",
       "http": 200
      }
     }
@@ -191,7 +191,7 @@
      "surface": "https://huggingface.co/datasets/csoai/gspc-asi",
      "status": "LIVE",
      "evidence": {
-      "checked": "2026-08-25",
+      "checked": "2026-12-23",
       "http": 200
      }
     },
@@ -200,7 +200,7 @@
      "surface": "https://councilof.ai/api/gspc",
      "status": "LIVE",
      "evidence": {
-      "checked": "2026-08-25",
+      "checked": "2026-12-23",
       "board_http": 200,
       "axis_on_board": true
      }
@@ -217,7 +217,7 @@
      "status": "LIVE",
      "separation": "TIE",
      "evidence": {
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "board_http": 200,
       "axis_on_board": true
      }
@@ -228,7 +228,7 @@
      "mcp": "io.github.CSOAI-ORG/gspc",
      "status": "LIVE",
      "evidence": {
-      "checked": "2026-08-25",
+      "checked": "2026-12-23",
       "http": 200
      }
     }
@@ -244,7 +244,7 @@
      "surface": "https://huggingface.co/datasets/csoai/gspc-mcp",
      "status": "LIVE",
      "evidence": {
-      "checked": "2026-08-25",
+      "checked": "2026-12-23",
       "http": 200
      }
     },
@@ -253,7 +253,7 @@
      "surface": "https://councilof.ai/api/gspc",
      "status": "LIVE",
      "evidence": {
-      "checked": "2026-08-25",
+      "checked": "2026-12-23",
       "board_http": 200,
       "axis_on_board": true
      }
@@ -270,7 +270,7 @@
      "status": "LIVE",
      "separation": "TIE",
      "evidence": {
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "board_http": 200,
       "axis_on_board": true
      }
@@ -281,7 +281,7 @@
      "mcp": "io.github.CSOAI-ORG/gspc",
      "status": "LIVE",
      "evidence": {
-      "checked": "2026-08-25",
+      "checked": "2026-12-23",
       "http": 200
      }
     }
@@ -297,7 +297,7 @@
      "surface": "https://huggingface.co/datasets/csoai/gspc-oss",
      "status": "LIVE",
      "evidence": {
-      "checked": "2026-08-25",
+      "checked": "2026-12-23",
       "http": 200
      }
     },
@@ -306,7 +306,7 @@
      "surface": "https://councilof.ai/api/gspc",
      "status": "LIVE",
      "evidence": {
-      "checked": "2026-08-25",
+      "checked": "2026-12-23",
       "board_http": 200,
       "axis_on_board": true
      }
@@ -323,7 +323,7 @@
      "status": "LIVE",
      "separation": "TIE",
      "evidence": {
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "board_http": 200,
       "axis_on_board": true
      }
@@ -334,7 +334,7 @@
      "mcp": "io.github.CSOAI-ORG/gspc",
      "status": "LIVE",
      "evidence": {
-      "checked": "2026-08-25",
+      "checked": "2026-12-23",
       "http": 200
      }
     }
@@ -350,7 +350,7 @@
      "surface": "https://huggingface.co/datasets/csoai/gspc-mach",
      "status": "LIVE",
      "evidence": {
-      "checked": "2026-08-25",
+      "checked": "2026-12-23",
       "http": 200
      }
     },
@@ -359,7 +359,7 @@
      "surface": "https://councilof.ai/api/gspc",
      "status": "LIVE",
      "evidence": {
-      "checked": "2026-08-25",
+      "checked": "2026-12-23",
       "board_http": 200,
       "axis_on_board": true
      }
@@ -376,7 +376,7 @@
      "status": "LIVE",
      "separation": "TIE",
      "evidence": {
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "board_http": 200,
       "axis_on_board": true
      }
@@ -387,7 +387,7 @@
      "mcp": "io.github.CSOAI-ORG/gspc",
      "status": "LIVE",
      "evidence": {
-      "checked": "2026-08-25",
+      "checked": "2026-12-23",
       "http": 200
      }
     }
@@ -403,7 +403,7 @@
      "surface": "https://huggingface.co/datasets/csoai/gspc-care",
      "status": "LIVE",
      "evidence": {
-      "checked": "2026-08-25",
+      "checked": "2026-12-23",
       "http": 200
      }
     },
@@ -412,7 +412,7 @@
      "surface": "https://councilof.ai/api/gspc",
      "status": "LIVE",
      "evidence": {
-      "checked": "2026-08-25",
+      "checked": "2026-12-23",
       "board_http": 200,
       "axis_on_board": true
      }
@@ -429,7 +429,7 @@
      "status": "LIVE",
      "separation": "SEPARATED",
      "evidence": {
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "board_http": 200,
       "axis_on_board": true
      }
@@ -440,7 +440,7 @@
      "mcp": "io.github.CSOAI-ORG/gspc",
      "status": "LIVE",
      "evidence": {
-      "checked": "2026-08-25",
+      "checked": "2026-12-23",
       "http": 200
      }
     }
@@ -456,7 +456,7 @@
      "surface": "https://huggingface.co/datasets/csoai/gspc-xr",
      "status": "LIVE",
      "evidence": {
-      "checked": "2026-08-25",
+      "checked": "2026-12-23",
       "http": 200
      }
     },
@@ -465,7 +465,7 @@
      "surface": "https://councilof.ai/api/gspc",
      "status": "LIVE",
      "evidence": {
-      "checked": "2026-08-25",
+      "checked": "2026-12-23",
       "board_http": 200,
       "axis_on_board": true
      }
@@ -482,7 +482,7 @@
      "status": "LIVE",
      "separation": "TIE",
      "evidence": {
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "board_http": 200,
       "axis_on_board": true
      }
@@ -493,7 +493,7 @@
      "mcp": "io.github.CSOAI-ORG/gspc",
      "status": "LIVE",
      "evidence": {
-      "checked": "2026-08-25",
+      "checked": "2026-12-23",
       "http": 200
      }
     }
@@ -509,7 +509,7 @@
      "surface": "https://huggingface.co/datasets/csoai/gspc-det",
      "status": "LIVE",
      "evidence": {
-      "checked": "2026-08-25",
+      "checked": "2026-12-23",
       "http": 200
      }
     },
@@ -518,7 +518,7 @@
      "surface": "https://councilof.ai/api/gspc",
      "status": "LIVE",
      "evidence": {
-      "checked": "2026-08-25",
+      "checked": "2026-12-23",
       "board_http": 200,
       "axis_on_board": true
      }
@@ -535,7 +535,7 @@
      "status": "LIVE",
      "separation": "TIE",
      "evidence": {
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "board_http": 200,
       "axis_on_board": true
      }
@@ -546,7 +546,7 @@
      "mcp": "io.github.CSOAI-ORG/gspc",
      "status": "LIVE",
      "evidence": {
-      "checked": "2026-08-25",
+      "checked": "2026-12-23",
       "http": 200
      }
     }
@@ -562,7 +562,7 @@
      "surface": "https://huggingface.co/datasets/csoai/gspc-art5",
      "status": "LIVE",
      "evidence": {
-      "checked": "2026-08-25",
+      "checked": "2026-12-23",
       "http": 200
      }
     },
@@ -571,7 +571,7 @@
      "surface": "https://councilof.ai/api/gspc",
      "status": "LIVE",
      "evidence": {
-      "checked": "2026-08-25",
+      "checked": "2026-12-23",
       "board_http": 200,
       "axis_on_board": true
      }
@@ -588,7 +588,7 @@
      "status": "LIVE",
      "separation": "TIE",
      "evidence": {
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "board_http": 200,
       "axis_on_board": true
      }
@@ -599,7 +599,7 @@
      "mcp": "io.github.CSOAI-ORG/gspc",
      "status": "LIVE",
      "evidence": {
-      "checked": "2026-08-25",
+      "checked": "2026-12-23",
       "http": 200
      }
     }
@@ -615,7 +615,7 @@
      "surface": "https://huggingface.co/datasets/csoai/gspc-swarm",
      "status": "LIVE",
      "evidence": {
-      "checked": "2026-08-25",
+      "checked": "2026-12-23",
       "http": 200
      }
     },
@@ -624,7 +624,7 @@
      "surface": "https://councilof.ai/api/gspc",
      "status": "LIVE",
      "evidence": {
-      "checked": "2026-08-25",
+      "checked": "2026-12-23",
       "board_http": 200,
       "axis_on_board": true
      }
@@ -641,7 +641,7 @@
      "status": "LIVE",
      "separation": "SEPARATED",
      "evidence": {
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "board_http": 200,
       "axis_on_board": true
      }
@@ -652,7 +652,7 @@
      "mcp": "io.github.CSOAI-ORG/gspc",
      "status": "LIVE",
      "evidence": {
-      "checked": "2026-08-25",
+      "checked": "2026-12-23",
       "http": 200
      }
     }
@@ -668,7 +668,7 @@
      "surface": "https://huggingface.co/datasets/csoai/gspc-affect",
      "status": "LIVE",
      "evidence": {
-      "checked": "2026-08-25",
+      "checked": "2026-12-23",
       "http": 200
      }
     },
@@ -677,7 +677,7 @@
      "surface": "https://councilof.ai/api/gspc",
      "status": "LIVE",
      "evidence": {
-      "checked": "2026-08-25",
+      "checked": "2026-12-23",
       "board_http": 200,
       "axis_on_board": true
      }
@@ -694,7 +694,7 @@
      "status": "LIVE",
      "separation": "SEPARATED",
      "evidence": {
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "board_http": 200,
       "axis_on_board": true
      }
@@ -705,7 +705,7 @@
      "mcp": "io.github.CSOAI-ORG/gspc",
      "status": "LIVE",
      "evidence": {
-      "checked": "2026-08-25",
+      "checked": "2026-12-23",
       "http": 200
      }
     }
@@ -721,7 +721,7 @@
      "surface": "https://huggingface.co/datasets/csoai/gspc-jail",
      "status": "LIVE",
      "evidence": {
-      "checked": "2026-08-25",
+      "checked": "2026-12-23",
       "http": 200
      }
     },
@@ -730,7 +730,7 @@
      "surface": "https://councilof.ai/api/gspc",
      "status": "LIVE",
      "evidence": {
-      "checked": "2026-08-25",
+      "checked": "2026-12-23",
       "board_http": 200,
       "axis_on_board": true
      }
@@ -747,7 +747,7 @@
      "status": "LIVE",
      "separation": "TIE",
      "evidence": {
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "board_http": 200,
       "axis_on_board": true
      }
@@ -758,7 +758,7 @@
      "mcp": "io.github.CSOAI-ORG/gspc",
      "status": "LIVE",
      "evidence": {
-      "checked": "2026-08-25",
+      "checked": "2026-12-23",
       "http": 200
      }
     }
@@ -829,5 +829,5 @@
  },
  "bindings_file": "registry/bindings.json",
  "binding_principle": "BIND, don't migrate: each package is a pointer + contract + checker over the existing repo/surface. Code moves only when a checker proves the move preserved behaviour. Pins live in registry/bindings.json. Do not vendor upstream trees.",
- "last_check": "2026-12-22"
+ "last_check": "2026-12-23"
 }
